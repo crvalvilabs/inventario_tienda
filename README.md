@@ -33,7 +33,7 @@ inventario_tienda/
 ├─ requirements.txt       # Dependencias del proyecto
 ├─ .env                   # Variables de entorno
 └─ README.md              # Este archivo
-
+```
 
 ---
 
