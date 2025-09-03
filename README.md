@@ -17,20 +17,23 @@ Permite registrar productos con nombre, cantidad, precio y código, almacenarlos
 ---
 
 ## Estructura del proyecto
+
+```text
 inventario_tienda/
 ├─ src/
-│ └─ inventory/
-│ ├─ init.py
-│ ├─ models.py # Clase Product
-│ ├─ repository.py # Manejo de archivos txt
-│ ├─ services.py # Lógica de negocio (CRUD)
-│ └─ cli.py # Menú interactivo en consola
+│  └─ inventory/
+│     ├─ __init__.py
+│     ├─ models.py        # Clase Product
+│     ├─ repository.py    # Manejo de archivos txt
+│     ├─ services.py      # Lógica de negocio
+│     └─ cli.py           # Menú interactivo en consola
 ├─ data/
-│ └─ inventory.txt # Archivo de datos (se crea si no existe)
-├─ main.py # Punto de entrada
-├─ requirements.txt # Dependencias del proyecto
-├─ .env # Variables de entorno
-└─ README.md # Este archivo
+│  └─ inventory.txt       # Archivo de datos (se crea si no existe)
+├─ main.py                # Punto de entrada
+├─ requirements.txt       # Dependencias del proyecto
+├─ .env                   # Variables de entorno
+└─ README.md              # Este archivo
+
 
 ---
 
